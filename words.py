@@ -1,0 +1,22 @@
+words = [
+    "python",
+    "computer",
+    "developer",
+    "keyboard",
+    "internet",
+    "programming",
+    "hangman",
+    "laptop",
+    "mobile",
+    "monitor",
+    "science",
+    "college",
+    "student",
+    "technology",
+    "project",
+    "artificial",
+    "intelligence",
+    "database",
+    "software",
+    "hardware"
+]
